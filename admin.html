@@ -17,11 +17,11 @@
 </div>
 </main>
 <script>
-const EXPECTED_AUTH_HASH='5c484ba96638481454e77b7c743048cb897c41bd21f0367eaa1131966ccc2b21';
+const EXPECTED_AUTH_HASH='d0e3f7da917cff3105607ed47b69f5916e028624b6c507ee143d6e5741156fbb';
 const API='https://api.github.com';const branch='main';const $=id=>document.getElementById(id);let items=[];let itemsSha='';
 function isAuthenticated(){return sessionStorage.getItem('vault.authenticated')==='true'}
-function showAdmin(){ $('login-screen').classList.add('hidden');$('admin-interface').classList.remove('hidden');load() }
-function showLogin(){ $('admin-interface').classList.add('hidden');$('login-screen').classList.remove('hidden');$('login-password').value='';$('login-error').textContent='';$('login-username').focus() }
+function showAdmin(){$('login-screen').classList.add('hidden');$('admin-interface').classList.remove('hidden');load()}
+function showLogin(){$('admin-interface').classList.add('hidden');$('login-screen').classList.remove('hidden');$('login-password').value='';$('login-error').textContent='';$('login-username').focus()}
 $('login-form').addEventListener('submit',async event=>{event.preventDefault();const button=$('login-submit');const username=$('login-username').value.trim().toLowerCase();const password=$('login-password').value;const error=$('login-error');button.disabled=true;error.textContent='';try{const input=new TextEncoder().encode(username+':'+password);const digest=await crypto.subtle.digest('SHA-256',input);const hash=Array.from(new Uint8Array(digest),byte=>byte.toString(16).padStart(2,'0')).join('');if(hash!==EXPECTED_AUTH_HASH){error.textContent='Incorrect username or password.';return}sessionStorage.setItem('vault.authenticated','true');showAdmin()}catch(err){error.textContent='Could not verify login. Please use a secure HTTPS connection and try again.'}finally{button.disabled=false}});
 $('logout').addEventListener('click',()=>{sessionStorage.removeItem('vault.authenticated');resetForm();showLogin()});
 function settings(){return{owner:localStorage.getItem('vault.owner')||$('owner').value.trim(),repo:localStorage.getItem('vault.repo')||$('repo').value.trim(),token:localStorage.getItem('vault.token')||$('token').value.trim()}}
