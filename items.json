@@ -1,296 +1,51 @@
 [
-  {
-    "image": "images/1796721825771287825688912730833.jpg",
-    "title": "Test",
-    "category": "LOT 49",
-    "description": "Testing"
-  },
-  {
-    "image": "images/1.png",
-    "title": "Uranium Glass Scalloped Open Salt / Toothpick Holder",
-    "category": "LOT 01",
-    "description": "Exquisite pressed uranium glass open salt cellar or toothpick holder featuring an undulating scalloped rim, scrolling foliate acanthus reliefs, and repeating circular cabochon lenses encircling the lower perimeter."
-  },
-  {
-    "image": "images/2.png",
-    "title": "Fenton Green Opalescent Hobnail 3-Footed Ruffled Bowl",
-    "category": "LOT 02",
-    "description": "Iconic Fenton art glass with hobnail texture across the spherical body, a heavily crimped milk-opalescent ruffled collar, and three molded peg feet."
-  },
-  {
-    "image": "images/3.png",
-    "title": "Uranium Depression Glass Footed Sherbet / Coupe Dish",
-    "category": "LOT 03",
-    "description": "Depression-era dessert coupe with a wide flared optic-paneled bowl tapering to an integral baluster stem and wide stepped circular base."
-  },
-  {
-    "image": "images/4.png",
-    "title": "Uranium Glass Citrus Juicer / Reamer Insert",
-    "category": "LOT 04",
-    "description": "Heavy-gauge citrus squeezer insert with a faceted central reamer cone, seed-retaining reservoir gutter, molded pouring lip, and stabilizing tabs."
-  },
-  {
-    "image": "images/5.png",
-    "title": "Uranium Depression Glass Paneled Water Tumbler",
-    "category": "LOT 05",
-    "description": "Everyday Depression-era drinking glass with eight broad vertical panels rising from a weighted molded base to a softly flared smooth lip."
-  },
-  {
-    "image": "images/6.png",
-    "title": "Uranium Glass Paneled Syrup Pitcher / Creamer",
-    "category": "LOT 06",
-    "description": "Breakfast syrup dispenser or cream jug with a multi-paneled conical chamber, molded collar, pinched pouring spout, and solid loop D-handle."
-  },
-  {
-    "image": "images/7.png",
-    "title": "Anchor Hocking \"Cameo\" (Ballerina) Square Bowl",
-    "category": "LOT 07",
-    "description": "Cameo pattern with dancing-nymph medallions and foliate scrolls within a scalloped square rim in authentic Cameo Green glass."
-  },
-  {
-    "image": "images/8.png",
-    "title": "Uranium Glass 4-Ring Ribbed Shot Glass / Taster",
-    "category": "LOT 08",
-    "description": "Mid-century heavy-base shot glass or spirit taster encircled by four equidistant raised horizontal rings."
-  },
-  {
-    "image": "images/9.png",
-    "title": "Uranium Depression Glass Two-Handled Footed Dish",
-    "category": "LOT 09",
-    "description": "Footed bonbon or relish dish with deep diamond-optic faceting, a scalloped petal rim, raised pedestal foot, and dual scroll handles."
-  },
-  {
-    "image": "images/10.png",
-    "title": "Uranium Glass \"Hen on Nest\" Miniature Covered Dish",
-    "category": "LOT 10",
-    "description": "Two-piece miniature covered animal dish depicting a resting hen with embossed feather details atop an oval basketweave dish."
-  },
-  {
-    "image": "images/11.png",
-    "title": "Uranium Depression Glass Ribbed Iced Tea Tumbler",
-    "category": "LOT 11",
-    "description": "Tall iced tea or water glass with vertical optic fluting from base to rim, a subtle waist ring, and a heavy molded base."
-  },
-  {
-    "image": "images/12.png",
-    "title": "Hocking \"Mayfair\" (Open Rose) Covered Candy Dish",
-    "category": "LOT 12",
-    "description": "Covered compote dish featuring deeply molded wild roses, foliate stems, and optic ribbing across the domed lid and two-handled footed bowl."
-  },
-  {
-    "image": "images/13.png",
-    "title": "Jeannette \"Sunflower\" Handled Round Platter",
-    "category": "LOT 13",
-    "description": "Circular serving tray with a bold concentric sunflower medallion and dense floral center, with rayed petal fluting extending to the rim."
-  },
-  {
-    "image": "images/14.png",
-    "title": "Equity \"Superbell\" Wind-Up Alarm Clock",
-    "category": "LOT 14",
-    "description": "Mid-century metal bedside alarm clock with a subsidiary alarm indicator sub-dial; painted hour markers and pointed luminous hands fluoresce vividly."
-  },
-  {
-    "image": "images/15.png",
-    "title": "Westclox \"Big Ben\" Loud Alarm Clock",
-    "category": "LOT 15",
-    "description": "Legendary American mechanical timepiece with a streamlined case, crescent alarm indicator, and luminous hand coatings."
-  },
-  {
-    "image": "images/16.png",
-    "title": "Westclox \"Baby Ben\" Oval/Round Alarm Clock",
-    "category": "LOT 16",
-    "description": "Baby Ben mechanical alarm clock with a chrome oval bezel, radial sunburst dial, luminous Arabic numerals, and broad luminous syringe hands."
-  },
-  {
-    "image": "images/17.png",
-    "title": "Westclox Vintage Square Mechanical Alarm Clock",
-    "category": "LOT 17",
-    "description": "Art Deco square bedside alarm clock with oversized luminous block numerals and matching sword hands."
-  },
-  {
-    "image": "images/18.png",
-    "title": "Set of 4 Uranium Glass 6-Sided Gaming Dice",
-    "category": "LOT 18",
-    "description": "Four matching six-sided gaming dice crafted from solid uranium glass with contrasting black enamel inset pips."
-  },
-  {
-    "image": "images/19.png",
-    "title": "Westclox Round Alarm Clock (White Casing)",
-    "category": "LOT 19",
-    "description": "Mid-century Westclox mechanical alarm clock with oversized bold luminous numerals and broad coated time hands."
-  },
-  {
-    "image": "images/20.png",
-    "title": "Uranium Glass Wide-Base Taper Candlestick Holder",
-    "category": "LOT 20",
-    "description": "Pressed uranium glass candlestick holder with a flared taper cup, baluster knob stem, and expansive saucer-style circular base."
-  },
-  {
-    "image": "images/21.png",
-    "title": "Uranium Glass Oval 11-Hole Flower Frog",
-    "category": "LOT 21",
-    "description": "Heavy solid molded uranium glass flower frog with eleven conical stem holes arranged across a convex oval body."
-  },
-  {
-    "image": "images/22.png",
-    "title": "Pair of Uranium Glass Ribbed Salt & Pepper Shakers",
-    "category": "LOT 22",
-    "description": "Matched Depression-era condiment shakers with elegant vertical optic fluting, tapered bodies, flared pedestal bases, and metal caps."
-  },
-  {
-    "image": "images/23.png",
-    "title": "Jeannette 2-Cup Measuring Pitcher with Reamer Top",
-    "category": "LOT 23",
-    "description": "Two-piece Depression kitchenware set comprising a heavy two-cup pitcher with molded volume markers and a fitted citrus reamer insert."
-  },
-  {
-    "image": "images/24.png",
-    "title": "Miniature Handled Pitcher / Measuring Shot Cup",
-    "category": "LOT 24",
-    "description": "Small handled glass pitcher or shot-measuring jug with a wide flared pouring rim, molded collar, and curved loop handle."
-  },
-  {
-    "image": "images/25.png",
-    "title": "Banded Beverage Pitcher with Glass Lid",
-    "category": "LOT 25",
-    "description": "Large-capacity beverage jug with concentric raised rings around the neck and shoulder, a substantial loop handle, and matching domed glass lid."
-  },
-  {
-    "image": "images/26.png",
-    "title": "Westclox Mechanical Alarm Clock (Black Casing)",
-    "category": "LOT 26",
-    "description": "Mechanical wind-up alarm clock in a sleek black body with large block luminous numerals and two-tone glowing syringe hands."
-  },
-  {
-    "image": "images/27.jpg",
-    "title": "Uranium Glass Diamond Optic Pitcher with Ice Lip",
-    "category": "LOT 27",
-    "description": "Substantial pressed glass beverage pitcher with a twisting diamond-optic quilt pattern, angular molded handle, and integral ice-retaining spout guard."
-  },
-  {
-    "image": "images/28.jpg",
-    "title": "Cadence \"Repeater\" Twin-Bell Mechanical Alarm Clock",
-    "category": "LOT 28",
-    "description": "Mechanical alarm clock with elevated twin ringing bells, top handle, serif Arabic numerals, and UV-reactive luminous hands and hour markers."
-  },
-  {
-    "image": "images/29.jpg",
-    "title": "Uranium Glass Embossed Floral Victorian Slipper",
-    "category": "LOT 29",
-    "description": "Victorian-style high-heeled slipper novelty with scrolling leaf bands, floral sprigs across the vamp, and a scalloped opening."
-  },
-  {
-    "image": "images/31.jpg",
-    "title": "Uranium Depression Glass 2-Part Divided Relish Dish",
-    "category": "LOT 30",
-    "description": "Streamlined Art Deco rectangular relish server with chamfered corners, stepped side walls, and an integral central partition dividing two wells."
-  },
-  {
-    "image": "images/32.jpg",
-    "title": "Pair of Uranium Glass Ringed Footed Dessert Coupes",
-    "category": "LOT 31",
-    "description": "Matched footed dessert bowls with raised horizontal bands encircling the upper rim and multi-sided paneled bases on circular feet."
-  },
-  {
-    "image": "images/33.png",
-    "title": "Uranium Glass 3-Footed Grapevine Cake Salver / Platter",
-    "category": "LOT 32",
-    "description": "Round cake salver adorned with relief grape clusters and foliage, a zig-zag register and beaded outer ring, supported by three shell feet."
-  },
-  {
-    "image": "images/30.jpg",
-    "title": "Pair of Uranium Glass Flared Hexagonal Salt & Pepper Shakers",
-    "category": "LOT 33",
-    "description": "Matched kitchen condiment shakers with vertical flat panels, flared hexagonal weighted bases, and domed perforated screw caps."
-  },
-  {
-    "image": "images/34.png",
-    "title": "Anchor Hocking \"Cameo\" (Ballerina) Handled Cup",
-    "category": "LOT 34",
-    "description": "Flat handled Cameo cup with the Dancing Girl medallion, foliate swags, vertical fluting, and a sturdy molded loop handle."
-  },
-  {
-    "image": "images/35.png",
-    "title": "Anchor Hocking \"Cameo\" (Ballerina) Scalloped Saucer",
-    "category": "LOT 35",
-    "description": "Pressed uranium glass saucer with a four-lobed scalloped rim, foliate scroll corner crests, and pearl-bead swags radiating inward."
-  },
-  {
-    "image": "images/36.png",
-    "title": "Hazel-Atlas \"Moderntone\" Concentric Band Salad Plate",
-    "category": "LOT 36",
-    "description": "Art Deco pressed glass plate with stepped concentric circular bands radiating from a flat recessed well to a broad planar rim."
-  },
-  {
-    "image": "images/37.png",
-    "title": "Hocking \"Princess\" Pattern Scalloped Handled Cup",
-    "category": "LOT 37",
-    "description": "Princess-pattern teacup with a scalloped rim, arched lace apron, Rococo acanthus scroll cartouches, and integral molded loop handle."
-  },
-  {
-    "image": "images/38.png",
-    "title": "Uranium Glass Handled Citrus Juicer / Reamer Bowl",
-    "category": "LOT 38",
-    "description": "Manual citrus juicer with a sharply fluted central reamer, deep collecting basin, molded pouring spout, ribbed loop handle, and thumb rest."
-  },
-  {
-    "image": "images/39.png",
-    "title": "Hand-Painted Floral Uranium Glass Footed Compote",
-    "category": "LOT 39",
-    "description": "Pedestal compote with a scalloped rim and hand-painted daisy blossoms, seed centers, and trailing leafy sprays against the glass."
-  },
-  {
-    "image": "images/40.png",
-    "title": "Uranium Glass Horizontal Ringed Footed Sherbet",
-    "category": "LOT 40",
-    "description": "Footed sherbet coupe with tight concentric horizontal rings around the conical bowl and circular foot, creating a stepped optic effect."
-  },
-  {
-    "image": "images/41.png",
-    "title": "Uranium Glass \"Beehive\" Covered Honey Pot / Jam Jar",
-    "category": "LOT 41",
-    "description": "Two-piece covered honey pot modeled as a traditional skep beehive, with relief bumblebees across the ringed body and domed fluted cover."
-  },
-  {
-    "image": "images/44.png",
-    "title": "Westclox \"Big Ben\" Style 7 Oval Mechanical Alarm Clock",
-    "category": "LOT 42",
-    "description": "Style 7 alarm clock with an elliptical case, polished chrome bezel, black pedestal stand, luminous Arabic numerals, and pointed hands."
-  },
-  {
-    "image": "images/43.png",
-    "title": "Set of 4 Uranium Glass Scalloped Leaf Dishes / Coasters",
-    "category": "LOT 43",
-    "description": "Set of four pressed-glass coasters with scalloped perimeter rims and naturalistic ribbed leaf relief, stems, and curving veins."
-  },
-  {
-    "image": "images/42.png",
-    "title": "Hocking \"Princess\" Two-Handled Covered Sugar Bowl",
-    "category": "LOT 44",
-    "description": "Covered Princess-pattern sugar bowl with dual loop handles, floral and Rococo scrollwork, and a conforming stepped lid with faceted finial."
-  },
-  {
-    "image": "images/45.jpg",
-    "title": "Uranium Glass Two-Handled Spiral Octagonal Platter",
-    "category": "LOT 45",
-    "description": "Octagonal serving tray with dynamic spiral flutes radiating from a central well, stepped ridges, and integrated side tab handles."
-  },
-  {
-    "image": "images/46.jpg",
-    "title": "Uranium Glass Footed Thumbprint Compote / Bowl",
-    "category": "LOT 46",
-    "description": "Pedestal compote with polished convex oval thumbprints around the bowl, an integral baluster stem, and a stepped circular base."
-  },
-  {
-    "image": "images/47.jpg",
-    "title": "Pair of Uranium Glass Foliate Leaf-Stem Candlestick Holders",
-    "category": "LOT 47",
-    "description": "Matched taper holders with columnar stems sculpted as overlapping acanthus leaves, embossed leafy bases, and flared tulip-form sockets."
-  },
-  {
-    "image": "images/48.jpg",
-    "title": "Uranium Glass Daisy & Button Victorian Boot Toothpick Holder",
-    "category": "LOT 48",
-    "description": "Victorian high-top boot novelty with Daisy & Button geometric relief, a ruffled collar, pointed toe, and elevated molded heel."
-  }
+  {"image":"images/1.png","title":"Uranium Glass Scalloped Open Salt / Toothpick Holder","category":"LOT 01","description":"Exquisite pressed uranium glass open salt cellar or toothpick holder featuring an undulating scalloped rim, scrolling foliate acanthus reliefs, and repeating circular cabochon lenses encircling the lower perimeter.","estimate":"$35 – $55"},
+  {"image":"images/2.png","title":"Fenton Green Opalescent Hobnail 3-Footed Ruffled Bowl","category":"LOT 02","description":"Iconic Fenton art glass with hobnail texture across the spherical body, a heavily crimped milk-opalescent ruffled collar, and three molded peg feet.","estimate":"$75 – $110"},
+  {"image":"images/3.png","title":"Uranium Depression Glass Footed Sherbet / Coupe Dish","category":"LOT 03","description":"Depression-era dessert coupe with a wide flared optic-paneled bowl tapering to an integral baluster stem and wide stepped circular base.","estimate":"$20 – $35"},
+  {"image":"images/4.png","title":"Uranium Glass Citrus Juicer / Reamer Insert","category":"LOT 04","description":"Heavy-gauge citrus squeezer insert with a faceted central reamer cone, seed-retaining reservoir gutter, molded pouring lip, and stabilizing tabs.","estimate":"$40 – $65"},
+  {"image":"images/5.png","title":"Uranium Depression Glass Paneled Water Tumbler","category":"LOT 05","description":"Everyday Depression-era drinking glass with eight broad vertical panels rising from a weighted molded base to a softly flared smooth lip.","estimate":"$18 – $30"},
+  {"image":"images/6.png","title":"Uranium Glass Paneled Syrup Pitcher / Creamer","category":"LOT 06","description":"Breakfast syrup dispenser or cream jug with a multi-paneled conical chamber, molded collar, pinched pouring spout, and solid loop D-handle.","estimate":"$45 – $70"},
+  {"image":"images/7.png","title":"Anchor Hocking \"Cameo\" (Ballerina) Square Bowl","category":"LOT 07","description":"Cameo pattern with dancing-nymph medallions and foliate scrolls within a scalloped square rim in authentic Cameo Green glass.","estimate":"$65 – $95"},
+  {"image":"images/8.png","title":"Uranium Glass 4-Ring Ribbed Shot Glass / Taster","category":"LOT 08","description":"Mid-century heavy-base shot glass or spirit taster encircled by four equidistant raised horizontal rings.","estimate":"$25 – $40"},
+  {"image":"images/9.png","title":"Uranium Depression Glass Two-Handled Footed Dish","category":"LOT 09","description":"Footed bonbon or relish dish with deep diamond-optic faceting, a scalloped petal rim, raised pedestal foot, and dual scroll handles.","estimate":"$30 – $50"},
+  {"image":"images/10.png","title":"Uranium Glass \"Hen on Nest\" Miniature Covered Dish","category":"LOT 10","description":"Two-piece miniature covered animal dish depicting a resting hen with embossed feather details atop an oval basketweave dish.","estimate":"$50 – $80"},
+  {"image":"images/11.png","title":"Uranium Depression Glass Ribbed Iced Tea Tumbler","category":"LOT 11","description":"Tall iced tea or water glass with vertical optic fluting from base to rim, a subtle waist ring, and a heavy molded base.","estimate":"$22 – $38"},
+  {"image":"images/12.png","title":"Hocking \"Mayfair\" (Open Rose) Covered Candy Dish","category":"LOT 12","description":"Covered compote dish featuring deeply molded wild roses, foliate stems, and optic ribbing across the domed lid and two-handled footed bowl.","estimate":"$75 – $120"},
+  {"image":"images/13.png","title":"Jeannette \"Sunflower\" Handled Round Platter","category":"LOT 13","description":"Circular serving tray with a bold concentric sunflower medallion and dense floral center, with rayed petal fluting extending to the rim.","estimate":"$45 – $75"},
+  {"image":"images/14.png","title":"Equity \"Superbell\" Wind-Up Alarm Clock","category":"LOT 14","description":"Mid-century metal bedside alarm clock with a subsidiary alarm indicator sub-dial; painted hour markers and pointed luminous hands fluoresce vividly.","estimate":"$40 – $70"},
+  {"image":"images/15.png","title":"Westclox \"Big Ben\" Loud Alarm Clock","category":"LOT 15","description":"Legendary American mechanical timepiece with a streamlined case, crescent alarm indicator, and luminous hand coatings.","estimate":"$60 – $95"},
+  {"image":"images/16.png","title":"Westclox \"Baby Ben\" Oval/Round Alarm Clock","category":"LOT 16","description":"Baby Ben mechanical alarm clock with a chrome oval bezel, radial sunburst dial, luminous Arabic numerals, and broad luminous syringe hands.","estimate":"$55 – $90"},
+  {"image":"images/17.png","title":"Westclox Vintage Square Mechanical Alarm Clock","category":"LOT 17","description":"Art Deco square bedside alarm clock with oversized luminous block numerals and matching sword hands.","estimate":"$50 – $85"},
+  {"image":"images/18.png","title":"Set of 4 Uranium Glass 6-Sided Gaming Dice","category":"LOT 18","description":"Four matching six-sided gaming dice crafted from solid uranium glass with contrasting black enamel inset pips.","estimate":"$60 – $95"},
+  {"image":"images/19.png","title":"Westclox Round Alarm Clock (White Casing)","category":"LOT 19","description":"Mid-century Westclox mechanical alarm clock with oversized bold luminous numerals and broad coated time hands.","estimate":"$45 – $75"},
+  {"image":"images/20.png","title":"Uranium Glass Wide-Base Taper Candlestick Holder","category":"LOT 20","description":"Pressed uranium glass candlestick holder with a flared taper cup, baluster knob stem, and expansive saucer-style circular base.","estimate":"$35 – $60"},
+  {"image":"images/21.png","title":"Uranium Glass Oval 11-Hole Flower Frog","category":"LOT 21","description":"Heavy solid molded uranium glass flower frog with eleven conical stem holes arranged across a convex oval body.","estimate":"$30 – $50"},
+  {"image":"images/22.png","title":"Pair of Uranium Glass Ribbed Salt & Pepper Shakers","category":"LOT 22","description":"Matched Depression-era condiment shakers with elegant vertical optic fluting, tapered bodies, flared pedestal bases, and metal caps.","estimate":"$45 – $75"},
+  {"image":"images/23.png","title":"Jeannette 2-Cup Measuring Pitcher with Reamer Top","category":"LOT 23","description":"Two-piece Depression kitchenware set comprising a heavy two-cup pitcher with molded volume markers and a fitted citrus reamer insert.","estimate":"$85 – $135"},
+  {"image":"images/24.png","title":"Miniature Handled Pitcher / Measuring Shot Cup","category":"LOT 24","description":"Small handled glass pitcher or shot-measuring jug with a wide flared pouring rim, molded collar, and curved loop handle.","estimate":"$25 – $40"},
+  {"image":"images/25.png","title":"Banded Beverage Pitcher with Glass Lid","category":"LOT 25","description":"Large-capacity beverage jug with concentric raised rings around the neck and shoulder, a substantial loop handle, and matching domed glass lid.","estimate":"$95 – $150"},
+  {"image":"images/26.png","title":"Westclox Mechanical Alarm Clock (Black Casing)","category":"LOT 26","description":"Mechanical wind-up alarm clock in a sleek black body with large block luminous numerals and two-tone glowing syringe hands.","estimate":"$40 – $65"},
+  {"image":"images/27.jpg","title":"Uranium Glass Diamond Optic Pitcher with Ice Lip","category":"LOT 27","description":"Substantial pressed glass beverage pitcher with a twisting diamond-optic quilt pattern, angular molded handle, and integral ice-retaining spout guard.","estimate":"$65 – $110"},
+  {"image":"images/28.jpg","title":"Cadence \"Repeater\" Twin-Bell Mechanical Alarm Clock","category":"LOT 28","description":"Mechanical alarm clock with elevated twin ringing bells, top handle, serif Arabic numerals, and UV-reactive luminous hands and hour markers.","estimate":"$40 – $70"},
+  {"image":"images/29.jpg","title":"Uranium Glass Embossed Floral Victorian Slipper","category":"LOT 29","description":"Victorian-style high-heeled slipper novelty with scrolling leaf bands, floral sprigs across the vamp, and a scalloped opening.","estimate":"$35 – $55"},
+  {"image":"images/31.jpg","title":"Uranium Depression Glass 2-Part Divided Relish Dish","category":"LOT 30","description":"Streamlined Art Deco rectangular relish server with chamfered corners, stepped side walls, and an integral central partition dividing two wells.","estimate":"$25 – $45"},
+  {"image":"images/32.jpg","title":"Pair of Uranium Glass Ringed Footed Dessert Coupes","category":"LOT 31","description":"Matched footed dessert bowls with raised horizontal bands encircling the upper rim and multi-sided paneled bases on circular feet.","estimate":"$30 – $50"},
+  {"image":"images/33.png","title":"Uranium Glass 3-Footed Grapevine Cake Salver / Platter","category":"LOT 32","description":"Round cake salver adorned with relief grape clusters and foliage, a zig-zag register and beaded outer ring, supported by three shell feet.","estimate":"$55 – $85"},
+  {"image":"images/30.jpg","title":"Pair of Uranium Glass Flared Hexagonal Salt & Pepper Shakers","category":"LOT 33","description":"Matched kitchen condiment shakers with vertical flat panels, flared hexagonal weighted bases, and domed perforated screw caps.","estimate":"$35 – $55"},
+  {"image":"images/34.png","title":"Anchor Hocking \"Cameo\" (Ballerina) Handled Cup","category":"LOT 34","description":"Flat handled Cameo cup with the Dancing Girl medallion, foliate swags, vertical fluting, and a sturdy molded loop handle.","estimate":"$20 – $35"},
+  {"image":"images/35.png","title":"Anchor Hocking \"Cameo\" (Ballerina) Scalloped Saucer","category":"LOT 35","description":"Pressed uranium glass saucer with a four-lobed scalloped rim, foliate scroll corner crests, and pearl-bead swags radiating inward.","estimate":"$15 – $25"},
+  {"image":"images/36.png","title":"Hazel-Atlas \"Moderntone\" Concentric Band Salad Plate","category":"LOT 36","description":"Art Deco pressed glass plate with stepped concentric circular bands radiating from a flat recessed well to a broad planar rim.","estimate":"$18 – $30"},
+  {"image":"images/37.png","title":"Hocking \"Princess\" Pattern Scalloped Handled Cup","category":"LOT 37","description":"Princess-pattern teacup with a scalloped rim, arched lace apron, Rococo acanthus scroll cartouches, and integral molded loop handle.","estimate":"$18 – $30"},
+  {"image":"images/38.png","title":"Uranium Glass Handled Citrus Juicer / Reamer Bowl","category":"LOT 38","description":"Manual citrus juicer with a sharply fluted central reamer, deep collecting basin, molded pouring spout, ribbed loop handle, and thumb rest.","estimate":"$35 – $60"},
+  {"image":"images/39.png","title":"Hand-Painted Floral Uranium Glass Footed Compote","category":"LOT 39","description":"Pedestal compote with a scalloped rim and hand-painted daisy blossoms, seed centers, and trailing leafy sprays against the glass.","estimate":"$45 – $75"},
+  {"image":"images/40.png","title":"Uranium Glass Horizontal Ringed Footed Sherbet","category":"LOT 40","description":"Footed sherbet coupe with tight concentric horizontal rings around the conical bowl and circular foot, creating a stepped optic effect.","estimate":"$22 – $38"},
+  {"image":"images/41.png","title":"Uranium Glass \"Beehive\" Covered Honey Pot / Jam Jar","category":"LOT 41","description":"Two-piece covered honey pot modeled as a traditional skep beehive, with relief bumblebees across the ringed body and domed fluted cover.","estimate":"$45 – $75"},
+  {"image":"images/44.png","title":"Westclox \"Big Ben\" Style 7 Oval Mechanical Alarm Clock","category":"LOT 42","description":"Style 7 alarm clock with an elliptical case, polished chrome bezel, black pedestal stand, luminous Arabic numerals, and pointed hands.","estimate":"$65 – $105"},
+  {"image":"images/43.png","title":"Set of 4 Uranium Glass Scalloped Leaf Dishes / Coasters","category":"LOT 43","description":"Set of four pressed-glass coasters with scalloped perimeter rims and naturalistic ribbed leaf relief, stems, and curving veins.","estimate":"$40 – $65"},
+  {"image":"images/42.png","title":"Hocking \"Princess\" Two-Handled Covered Sugar Bowl","category":"LOT 44","description":"Covered Princess-pattern sugar bowl with dual loop handles, floral and Rococo scrollwork, and a conforming stepped lid with faceted finial.","estimate":"$45 – $75"},
+  {"image":"images/45.jpg","title":"Uranium Glass Two-Handled Spiral Octagonal Platter","category":"LOT 45","description":"Octagonal serving tray with dynamic spiral flutes radiating from a central well, stepped ridges, and integrated side tab handles.","estimate":"$35 – $55"},
+  {"image":"images/46.jpg","title":"Uranium Glass Footed Thumbprint Compote / Bowl","category":"LOT 46","description":"Pedestal compote with polished convex oval thumbprints around the bowl, an integral baluster stem, and a stepped circular base.","estimate":"$45 – $75"},
+  {"image":"images/47.jpg","title":"Pair of Uranium Glass Foliate Leaf-Stem Candlestick Holders","category":"LOT 47","description":"Matched taper holders with columnar stems sculpted as overlapping acanthus leaves, embossed leafy bases, and flared tulip-form sockets.","estimate":"$50 – $85"},
+  {"image":"images/48.jpg","title":"Uranium Glass Daisy & Button Victorian Boot Toothpick Holder","category":"LOT 48","description":"Victorian high-top boot novelty with Daisy & Button geometric relief, a ruffled collar, pointed toe, and elevated molded heel.","estimate":"$35 – $55"},
+  {"image":"images/1796721825771287825688912730833.jpg","title":"Test","category":"LOT 49","description":"Testing","estimate":""}
 ]
